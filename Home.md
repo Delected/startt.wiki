@@ -1,4 +1,3 @@
 # Welcome to the wiki!
-
-## Check out the pages on the sidebar!
+**Check out the pages on the sidebar!**
 
