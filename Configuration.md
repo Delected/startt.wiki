@@ -1,3 +1,8 @@
+# SEE THE INSTALLATION PAGE FIRST
+
+## Changing name (recommended)
+Under `index.html`, change the title to whatever you would like. This is the name that will appear on the tab. Next, find the `h1` tag that says "Welcome Back!". Edit this to your liking. There will be a tutorial on changing the icon on the tab soon.
+
 ## Setting up weather (recommended)
 In the near future, there will be an option to disable the weather in case you do not want to. For now, it will just be 0 degrees until configured.
 
@@ -21,7 +26,9 @@ In `styles.css` there is a property that sets the background image under the `bo
 In `styles.css` there is a property that sets the font under the `body` selector. Change this to your liking.
 
 # Changing search engine (optional)
-In the `app.js` file, look for a method call to `window.open`. Change the URL to the query URL for the search engine of your choice. You can find this by searching something using that search engine and looking at the URL it brought you to. Usually it will be something like `somesite.com&q=your+search+here`. Please ommit your search term when replacing the URL.
+In the `app.js` file, look for a method call to `window.open`. Change the URL to the query URL for the search engine of your choice. You can find this by searching something using that search engine and looking at the URL it brought you to. Usually it will be something like `somesite.com&q=your+search+here`. Please omit your search term when replacing the URL (e.g. `google.com&q=`).
+
+Note that the startpage will still display Search with DuckDuckGo by default. You can change this in `index.html` in the search div.
 
 # Change colours (optional)
 TODO: Write a separate wiki page on configuring colours. These will probably be moved into a separate CSS variables file. For now, you will have to manually go through `styles.css`. PYWAL SUPPORT COMING SOON :DD
