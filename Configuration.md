@@ -1,5 +1,3 @@
-# Table of contents
-
 ## Setting up weather (recommended)
 In the near future, there will be an option to disable the weather in case you do not want to. For now, it will just be 0 degrees until configured.
 
